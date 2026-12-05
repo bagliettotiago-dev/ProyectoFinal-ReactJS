@@ -1,0 +1,14 @@
+import SEO from "../components/SEO.jsx";
+import { Link } from "react-router-dom";
+import { useCart } from "../context/CartContext.jsx";
+const money = value => new Intl.NumberFormat("es-AR", { style: "currency", currency: "ARS", maximumFractionDigits: 0 }).format(value);
+
+export default function Carrito() {
+  const { cart, clearCart, removeItem, updateQuantity, totalItems, totalPrice } = useCart();
+  if (!cart.length) return <section className="container section empty-cart"><SEO title="Carrito" description="Revisá los destinos que agregaste al carrito." /><div className="empty-icon">🧳</div><span className="eyebrow">TU PRÓXIMA AVENTURA</span><h1>Tu carrito está esperando un destino</h1><p>Explorá los viajes disponibles y agregá las opciones que te interesen.</p><Link to="/productos" className="button button-accent">Explorar destinos →</Link></section>;
+
+  return <section className="container section"><SEO title="Carrito" description="Revisá los destinos que agregaste al carrito." /><div className="page-intro"><span className="eyebrow">REVISÁ TU SELECCIÓN</span><h1>Tu carrito de viajes</h1><p>{totalItems} {totalItems === 1 ? "opción seleccionada" : "opciones seleccionadas"}. Los precios son estimativos.</p></div>
+    <div className="cart-layout"><div className="cart-list">{cart.map(producto => <article className="cart-item" key={producto.id}><img src={producto.imagen} alt={producto.destino || producto.titulo} /><div className="cart-item-info"><span className="destination">{producto.destino}</span><h2>{producto.titulo}</h2><p>{money(producto.precio)} por unidad</p><div className="quantity"><button aria-label={`Restar ${producto.titulo}`} onClick={() => updateQuantity(producto.id, producto.quantity - 1)}>−</button><span>{producto.quantity}</span><button aria-label={`Sumar ${producto.titulo}`} onClick={() => updateQuantity(producto.id, producto.quantity + 1)}>+</button></div></div><div className="cart-item-end"><strong>{money(producto.precio * producto.quantity)}</strong><button className="remove-button" onClick={() => removeItem(producto.id)}>Eliminar</button></div></article>)}</div>
+      <aside className="summary-card"><h2>Resumen</h2><p><span>Opciones en el carrito</span><strong>{totalItems}</strong></p><p><span>Subtotal estimado</span><strong>{money(totalPrice)}</strong></p><hr/><p className="summary-total"><span>Total estimado</span><strong>{money(totalPrice)}</strong></p><button className="button button-accent full" onClick={() => window.alert("Esta es una demostración educativa. No se procesan pagos ni reservas reales.")}>Continuar con la consulta</button><button className="text-button clear-button" onClick={clearCart}>Vaciar carrito</button><small>No se realizan pagos ni reservas reales desde esta web.</small></aside>
+    </div><p className="cart-back"><Link to="/productos">← Seguir explorando destinos</Link></p></section>;
+}

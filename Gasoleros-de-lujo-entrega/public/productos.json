@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "titulo": "Paquete a Bariloche · 7 días",
+    "precio": 450000,
+    "categoria": "paquetes",
+    "destino": "Bariloche, Argentina",
+    "duracion": "7 días / 6 noches",
+    "imagen": "https://tse2.mm.bing.net/th/id/OIP.l0nUsmPQ3Jn7vFWbWTeMBAHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descripcion": "Disfrutá de la Patagonia, sus lagos y montañas. Incluye alojamiento con desayuno y una excursión por el Circuito Chico.",
+    "incluye": [
+      "6 noches de alojamiento",
+      "Desayuno",
+      "Excursión Circuito Chico"
+    ],
+    "destacado": true
+  },
+  {
+    "id": "2",
+    "titulo": "Vuelo a Río de Janeiro",
+    "precio": 320000,
+    "categoria": "vuelos",
+    "destino": "Río de Janeiro, Brasil",
+    "duracion": "Vuelo ida y vuelta",
+    "imagen": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=1200&q=85",
+    "descripcion": "Viví las playas y la energía de Río de Janeiro con una opción de vuelo ida y vuelta. Equipaje sujeto a las condiciones de la tarifa.",
+    "incluye": [
+      "Vuelo ida y vuelta",
+      "Equipaje según tarifa",
+      "Asistencia para la reserva"
+    ],
+    "destacado": true
+  },
+  {
+    "id": "3",
+    "titulo": "Hotel frente al mar en Punta Cana",
+    "precio": 950000,
+    "categoria": "hoteles",
+    "destino": "Punta Cana, República Dominicana",
+    "duracion": "7 noches",
+    "imagen": "https://tse1.mm.bing.net/th/id/OIP.0zybVFWqpRicddgwRzakAAHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descripcion": "Descansá en un resort junto al mar Caribe. Consultá disponibilidad y condiciones del régimen all inclusive.",
+    "incluye": [
+      "7 noches de alojamiento",
+      "Piscina y acceso a playa",
+      "Régimen all inclusive sujeto a disponibilidad"
+    ],
+    "destacado": true
+  },
+  {
+    "id": "4",
+    "titulo": "Escapada a las Cataratas",
+    "precio": 285000,
+    "categoria": "paquetes",
+    "destino": "Puerto Iguazú, Argentina",
+    "duracion": "4 días / 3 noches",
+    "imagen": "https://tse1.mm.bing.net/th/id/OIP.s8KkCS7mr0wAuQiYTAnonwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descripcion": "Conocé una de las maravillas naturales de la región con tiempo para recorrer los paisajes de la selva misionera.",
+    "incluye": [
+      "3 noches de alojamiento",
+      "Desayuno",
+      "Orientación para visitar el parque"
+    ],
+    "destacado": false
+  },
+  {
+    "id": "5",
+    "titulo": "Aventura en Mendoza",
+    "precio": 390000,
+    "categoria": "paquetes",
+    "destino": "Mendoza, Argentina",
+    "duracion": "5 días / 4 noches",
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1200&q=85",
+    "descripcion": "Una escapada entre montañas, paisajes y gastronomía regional. Las excursiones se coordinan según temporada.",
+    "incluye": [
+      "4 noches de alojamiento",
+      "Desayuno",
+      "Guía de actividades sugeridas"
+    ],
+    "destacado": false
+  },
+  {
+    "id": "6",
+    "titulo": "Hotel boutique en Buenos Aires",
+    "precio": 210000,
+    "categoria": "hoteles",
+    "destino": "Buenos Aires, Argentina",
+    "duracion": "3 noches",
+    "imagen": "https://tse1.mm.bing.net/th/id/OIP.456Hw1HFVvrW4YST-qehDAHaF7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descripcion": "Ideal para una escapada urbana, cerca de propuestas culturales, cafés y paseos por la ciudad.",
+    "incluye": [
+      "3 noches de alojamiento",
+      "Wi-Fi sujeto al hotel",
+      "Desayuno según tarifa"
+    ],
+    "destacado": false
+  }
+]
